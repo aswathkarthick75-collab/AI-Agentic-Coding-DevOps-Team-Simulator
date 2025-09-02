@@ -1,7 +1,7 @@
 import React from 'react';
 import { Card, CardHeader, CardContent } from '../ui/Card';
 import { Button } from '../ui/Button';
-import { Play, CheckCircle, Clock, AlertCircle, User } from 'lucide-react';
+import { Play, CheckCircle, Clock, AlertCircle, User, Zap } from 'lucide-react';
 import { clsx } from 'clsx';
 
 const pipelineStages = [
